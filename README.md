@@ -58,6 +58,7 @@ Les exercices sont rangés dans le dossier [EXERCICES](EXERCICES). Ce sont des m
 | 2 | [Hooks personnalisés](EXERCICES/Ex-Sprint2/creation-hook) | Création des hooks `useFetch`, `useProductDetail` (un produit de Fake Store API) et `useWindowSize` (taille de la fenêtre, message différent sous 768 px). | React, Vite |
 | 2 | [Optimiser ses hooks](EXERCICES/Ex-Sprint2/optimiser-hooks) | Six exercices pour éviter les re-renders inutiles : fonction stable avec `useCallback`, calcul et objet mémorisés avec `useMemo`, focus automatique et compteur de rendus avec `useRef`, et un hook `useStopwatch` (chronomètre). | React, Vite |
 | 2 | [Formulaire en 3 étapes avec useReducer](EXERCICES/Ex-Sprint2/pratique-avancé) | Formulaire d'inscription en 3 étapes (identité, mot de passe, récapitulatif) avec validation à chaque étape. Tout l'état est réuni dans un seul objet géré par `useReducer` et des actions (`SET_FIELD`, `NEXT_STEP`, `SUBMIT`…). | React, Vite |
+| 2 | [Gérer un état avec useReducer](EXERCICES/Ex-Sprint2/useReducer) | Trois reducers : une notification (affichée / masquée), un appel API simulé (`idle`, `loading`, `success`, `error`) et un panier d'achat (ajout, quantités, suppression, total). | React, Vite |
 
 Les prochains TP, masterclass et exercices seront ajoutés au fil du bootcamp.
 
