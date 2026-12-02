@@ -1,0 +1,1 @@
+SELECT * FROM Chiens WHERE IdClient = 5;
