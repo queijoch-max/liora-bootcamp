@@ -60,6 +60,7 @@ Les exercices sont rangés dans le dossier [EXERCICES](EXERCICES). Ce sont des m
 | 2 | [Formulaire en 3 étapes avec useReducer](EXERCICES/Ex-Sprint2/pratique-avancé) | Formulaire d'inscription en 3 étapes (identité, mot de passe, récapitulatif) avec validation à chaque étape. Tout l'état est réuni dans un seul objet géré par `useReducer` et des actions (`SET_FIELD`, `NEXT_STEP`, `SUBMIT`…). | React, Vite |
 | 2 | [Gérer un état avec useReducer](EXERCICES/Ex-Sprint2/useReducer) | Trois reducers : une notification (affichée / masquée), un appel API simulé (`idle`, `loading`, `success`, `error`) et un panier d'achat (ajout, quantités, suppression, total). | React, Vite |
 | 2 | [Pattern Store natif](EXERCICES/Ex-Sprint2/pattern-store) | Trois stores globaux avec **Context + useReducer**, sans prop drilling : authentification (connexion / déconnexion), notifications qui disparaissent après 3 secondes, et changement de langue avec une fonction de traduction `t(key)`. | React, Vite |
+| 3 | [SQL — Chiens pour tous](EXERCICES/Ex-Sprint3/ChiensPourTous) | Base d'un chenil (chiens, clients, races) : création des tables, CRUD, requêtes filtrées et triées, jointures, agrégats avec `GROUP BY` / `HAVING`, sous-requêtes, vue et **trigger** d'audit. La base est aussi interrogée depuis **Node.js**, avec une **transaction** et des requêtes préparées. | SQL, SQLite, Node.js |
 
 Les prochains TP, masterclass et exercices seront ajoutés au fil du bootcamp.
 
